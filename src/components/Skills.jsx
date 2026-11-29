@@ -11,25 +11,28 @@ const skillGroups = [
     ],
   },
   {
-    title: "Development",
+    title: "Backend & Data",
     skills: [
-      "Responsive Design",
+      "Node.js",
+      "Express",
+      "SQLite",
+      "Multer",
       "REST APIs",
-      "React Hooks",
-      "State Management",
-      "DOM Manipulation",
     ],
   },
   {
-  title: "Tools",
-  skills: [
-    "Git",
-    "GitHub",
-    "Vite",
-    "Vercel",
-    "Netlify",
-  ],
-},
+    title: "Development & Tools",
+    skills: [
+      "Responsive Design",
+      "React Hooks",
+      "State Management",
+      "Git",
+      "GitHub",
+      "Vite",
+      "Vercel",
+      "Netlify",
+    ],
+  },
 ];
 
 function Skills() {
