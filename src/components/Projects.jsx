@@ -1,13 +1,13 @@
 const featuredProjects = [
   {
-    title: "Floral Collection",
+    title: "Warehouse Asset Tracker",
     description:
-      "A responsive ecommerce-style website for a hijab collection, designed with a clean product-focused interface and responsive layouts.",
-    tech: ["HTML", "CSS", "JavaScript"],
-    github: "https://github.com/munibah1707-cpu/floralcollection",
-    live: "https://floralcollection.netlify.app/",
+      "Full-stack inventory tracking system built as a full-stack internship assignment for warehouse staff and managers across desktop and mobile over local Wi-Fi. Includes live photo capture with instant preview, debounced Asset ID search, detail views (/assets/:assetId), automated API ingestion, and atomic SQLite + Multer file cleanup on duplicate conflicts or deletions.",
+    tech: ["React", "Vite", "Node.js", "Express", "SQLite", "Multer"],
+    github: "https://github.com/munibah1707-cpu/warehouse-asset-tracker",
+    live: "",
     type: "Featured Project",
-    image: "/projects/floral-collection.png",
+    image: "/projects/warehouse-asset-tracker.png",
   },
   {
     title: "Pulse Dashboard",
@@ -26,10 +26,46 @@ const otherProjects = [
     title: "Seat Availability Tracker",
     description:
       "A multi-page venue seat management SPA built with React, featuring real-time seat tracking, live REST API integration, and useReducer-based state management with custom hooks and per-route error boundaries.",
-     tech: ["React", "React Router", "Tailwind CSS"],
+    tech: ["React", "React Router", "Tailwind CSS"],
     github: "https://github.com/munibah1707-cpu/Seat-Availability-Tracker",
     live: "https://seat-availability-tracker-loyf.vercel.app/",
     image: "/projects/seat-availability.png",
+  },
+  {
+    title: "Floral Collection",
+    description:
+      "A responsive ecommerce-style website for a hijab collection, designed with a clean product-focused interface and responsive layouts.",
+    tech: ["HTML", "CSS", "JavaScript"],
+    github: "https://github.com/munibah1707-cpu/floralcollection",
+    live: "https://floralcollection.netlify.app/",
+    image: "/projects/floral-collection.png",
+  },
+  {
+    title: "Laleh by Amal",
+    description:
+      "Responsive React storefront sample built for the clothing brand Laleh by Amal, showcasing brand visuals and mobile-friendly browsing.",
+    tech: ["React", "Responsive Design"],
+    github: "",
+    live: "https://laleh-by-amal-sample.vercel.app/",
+    image: "/projects/laleh-by-amal.png",
+  },
+  {
+    title: "Rivaaya",
+    description:
+      "Responsive React landing page sample created for the clothing brand Rivaaya, structured for clean product presentation across screen sizes.",
+    tech: ["React", "Responsive Design"],
+    github: "",
+    live: "https://rivaayapk-sample.vercel.app/",
+    image: "/projects/rivaaya.png",
+  },
+  {
+    title: "Saeed Dental Concept",
+    description:
+      "Responsive React homepage built for a dental clinic concept, focused on clear clinic information, service presentation, and mobile usability.",
+    tech: ["React", "Responsive Design"],
+    github: "",
+    live: "https://saeed-dental-concept.vercel.app/",
+    image: "/projects/saeed-dental.png",
   },
   {
     title: "Pokémon Memory Game",
@@ -63,13 +99,17 @@ const otherProjects = [
 function ProjectLinks({ github, live }) {
   return (
     <div className="project-links">
-      <a href={live} target="_blank" rel="noreferrer">
-        Live Demo ↗
-      </a>
+      {live && (
+        <a href={live} target="_blank" rel="noreferrer">
+          Live Demo ↗
+        </a>
+      )}
 
-      <a href={github} target="_blank" rel="noreferrer">
-        GitHub ↗
-      </a>
+      {github && (
+        <a href={github} target="_blank" rel="noreferrer">
+          GitHub ↗
+        </a>
+      )}
     </div>
   );
 }
@@ -80,7 +120,7 @@ function Projects() {
       <div className="section-container">
         <div className="section-heading">
           <p className="section-label">Selected Work</p>
-          <h2>Projects I've built while learning and growing.</h2>
+          <h2>Projects I&apos;ve built while learning and growing.</h2>
         </div>
 
         <div className="featured-projects">
